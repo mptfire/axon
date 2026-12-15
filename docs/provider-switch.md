@@ -34,7 +34,7 @@ docker restart axon
 ## 3. Verify
 
 ``` bash
-curl -s -u steve:*** https://axon.rtard.de/v1/ai/status   # provider/model/healthy:true
+curl -s -u admin:*** https://axon.example.com/v1/ai/status   # provider/model/healthy:true
 ```
 
 Then exercise each feature once: digest, briefing, chat (web or MCP
